@@ -1,0 +1,10 @@
+# Core scientific stack
+numpy
+scipy
+matplotlib
+
+# Mie scattering
+PyMieScatt
+
+# Optional (only if you want to run this in Jupyter)
+# jupyterlab
